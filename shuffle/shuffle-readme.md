@@ -254,9 +254,6 @@ sudo docker compose up -d
 
 The first start downloads several images and can take a few minutes.
 
-<p align="center">
-  <img src="../Images/shuffle/install-compose.png" alt="docker compose up for Shuffle" width="85%"/>
-</p>
 
 ### Step 5: Check the containers
 
